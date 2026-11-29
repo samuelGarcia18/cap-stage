@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T15:13:00Z",
+ "updated": "2026-11-29T15:15:05Z",
  "errors": {},
  "manual": [
   {
@@ -66,7 +66,7 @@
    "name": "RTX (Raytheon, Collins, Pratt & Whitney)",
    "sector": "Défense",
    "url": "https://careers.rtx.com",
-   "why": "page inaccessible (HTTPError)"
+   "why": "système de recrutement non détecté (page chargée par JavaScript ou outil maison)"
   },
   {
    "name": "Rolls-Royce",
@@ -412,28 +412,6 @@
    "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Human-Resource-Intern---Linthicum-MD_R10262069"
   },
   {
-   "id": "dfc7b92411bd",
-   "company": "Northrop Grumman",
-   "sector": "Défense",
-   "source": "Site entreprise",
-   "first_seen": "2026-11-26T16:33:30Z",
-   "title": "2027 Cybersecurity Intern - Linthicum MD",
-   "city": "United States-Maryland-Linthicum",
-   "country": "United States of America",
-   "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Cybersecurity-Intern---Linthicum-MD_R10261960"
-  },
-  {
-   "id": "af6dd865ebd9",
-   "company": "Northrop Grumman",
-   "sector": "Défense",
-   "source": "Site entreprise",
-   "first_seen": "2026-11-26T16:33:30Z",
-   "title": "2027 Computer Systems Intern - Linthicum MD",
-   "city": "United States-Maryland-Linthicum",
-   "country": "United States of America",
-   "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Computer-Systems-Intern---Linthicum-MD_R10261959"
-  },
-  {
    "id": "c41a78ee26dc",
    "company": "Northrop Grumman",
    "sector": "Défense",
@@ -663,17 +641,6 @@
    "city": "Singapore",
    "country": "Singapour",
    "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Singapore/Industrialization---Maintenance-Intern_R0340756"
-  },
-  {
-   "id": "8ee1c657daa2",
-   "company": "Northrop Grumman",
-   "sector": "Défense",
-   "source": "Site entreprise",
-   "first_seen": "2026-11-20T15:01:36Z",
-   "title": "2027 AI/ML Engineering Intern - Morrisville NC",
-   "city": "United States-North Carolina-Morrisville",
-   "country": "United States of America",
-   "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-North-Carolina-Morrisville/XMLNAME-2027-AI-ML-Engineering-Intern---Morrisville-NC_R10261585-1"
   },
   {
    "id": "a738bd00df2a",
