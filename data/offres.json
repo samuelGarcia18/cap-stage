@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T15:15:05Z",
+ "updated": "2026-11-30T18:39:32Z",
  "errors": {},
  "manual": [
   {
@@ -137,37 +137,213 @@
  ],
  "offers": [
   {
-   "id": "040d2218d266",
+   "id": "83078a3930ec",
    "company": "Airbus",
    "sector": "Aéronautique",
    "source": "Site entreprise",
-   "first_seen": "2026-11-28T15:13:00Z",
-   "title": "VIE 2026-China- Commercial Support Manager (Commercial and Administration Support) (ALL GENDER)",
-   "city": "Beijing",
-   "country": "China",
-   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Beijing/VIE-2026-China--Commercial-Support-Manager--Commercial-and-Administration-Support---ALL-GENDER-_JR10457113"
+   "first_seen": "2026-11-30T18:39:32Z",
+   "title": "(HR/Business) Learning & Development  Placement (12.5 months)",
+   "city": "Broughton",
+   "country": "Royaume-Uni",
+   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Broughton/XMLNAME--HR-Business--Learning---Development--Placement--125-months-_JR10429584"
   },
   {
-   "id": "57f7b3c48c10",
+   "id": "152a99cd957e",
    "company": "Airbus",
    "sector": "Aéronautique",
    "source": "Site entreprise",
-   "first_seen": "2026-11-28T15:13:00Z",
-   "title": "VIE - Financial Systems Specialist (ALL GENDER)",
-   "city": "Beijing",
-   "country": "China",
-   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Beijing/VIE---Financial-Systems-Specialist_JR10460379"
+   "first_seen": "2026-11-30T18:39:32Z",
+   "title": "Plant Production Support Placement (12.5 months)",
+   "city": "Broughton",
+   "country": "Royaume-Uni",
+   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Broughton/Plant-Production-Support-Placement--125-Months-_JR10428430"
   },
   {
-   "id": "8ddf4e41c9a8",
+   "id": "ff041f7dc99e",
    "company": "Airbus",
    "sector": "Aéronautique",
    "source": "Site entreprise",
-   "first_seen": "2026-11-28T15:13:00Z",
-   "title": "VIE - Stress Engineer (d/f/m)",
+   "first_seen": "2026-11-30T18:39:32Z",
+   "title": "Facilities Business Operations Placement (12.5 months)",
+   "city": "Broughton",
+   "country": "Royaume-Uni",
+   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Broughton/Facilities-Business-Operations-Placement--125-months-_JR10424227"
+  },
+  {
+   "id": "0c73e21dc34d",
+   "company": "Airbus",
+   "sector": "Aéronautique",
+   "source": "Site entreprise",
+   "first_seen": "2026-11-30T18:39:32Z",
+   "title": "#DISCOVER  2027-2028 Maintenance support to New Production Line  in Illescas Plant Internship",
+   "city": "Illescas",
+   "country": "Espagne",
+   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Illescas/XMLNAME--DISCOVER--2027-2028-Maintenance-support-to-New-Production-Line--in-Illescas-Plant-Internship_JR10459828"
+  },
+  {
+   "id": "eeb33eb96cf4",
+   "company": "Airbus",
+   "sector": "Aéronautique",
+   "source": "Site entreprise",
+   "first_seen": "2026-11-30T18:39:32Z",
+   "title": "#MAIR2027 Stress Methods Internship",
+   "city": "Getafe Area",
+   "country": "Espagne",
+   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/XMLNAME--MAIR2027-Stress-Methods-Internship_JR10457308"
+  },
+  {
+   "id": "ba6d2c3c2138",
+   "company": "Airbus",
+   "sector": "Aéronautique",
+   "source": "Site entreprise",
+   "first_seen": "2026-11-30T18:39:32Z",
+   "title": "#MAIR2027 Stress Methods F&DT Internship",
+   "city": "Getafe Area",
+   "country": "Espagne",
+   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/XMLNAME--MAIR2027-Stress-Methods-F-DT-Internship_JR10460780"
+  },
+  {
+   "id": "bc1a5d0024d6",
+   "company": "Airbus",
+   "sector": "Aéronautique",
+   "source": "Site entreprise",
+   "first_seen": "2026-11-30T18:39:32Z",
+   "title": "MAIR 2027-2028 Cabin & Cargo trainee",
+   "city": "Getafe Area",
+   "country": "Espagne",
+   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/MAIR-2027-2028-Cabin---Cargo-trainee_JR10457367"
+  },
+  {
+   "id": "8946fd90915a",
+   "company": "Airbus",
+   "sector": "Aéronautique",
+   "source": "Site entreprise",
+   "first_seen": "2026-11-30T18:39:32Z",
+   "title": "2026-27 INTERNSHIP MASTER AIRFRAME",
+   "city": "Getafe Area",
+   "country": "Espagne",
+   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/XMLNAME-2026-27-INTERNSHIP-MASTER-AIRFRAME_JR10461244"
+  },
+  {
+   "id": "a167b7d5efdf",
+   "company": "Airbus",
+   "sector": "Aéronautique",
+   "source": "Site entreprise",
+   "first_seen": "2026-11-30T18:39:32Z",
+   "title": "Werkstudent (d/m/w) für A400M Structural Assembly / Equipment Installation",
+   "city": "Bremen Area",
+   "country": "Allemagne",
+   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bremen-Area/Werkstudent--d-m-w--fr-A400M-Structural-Assembly---Equipment-Installation_JR10457738"
+  },
+  {
+   "id": "15ca6d7e498c",
+   "company": "Airbus",
+   "sector": "Aéronautique",
+   "source": "Site entreprise",
+   "first_seen": "2026-11-30T18:39:32Z",
+   "title": "#Discover I 2027-2028 Production Support A350 S19 Line 1 Internship",
+   "city": "Getafe Area",
+   "country": "Espagne",
+   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/XMLNAME--Discover-I-2027-2028-Production-Support-A350-S19-Line-1-Internship_JR10457449"
+  },
+  {
+   "id": "1402f92fa492",
+   "company": "Airbus",
+   "sector": "Aéronautique",
+   "source": "Site entreprise",
+   "first_seen": "2026-11-30T18:39:32Z",
+   "title": "#Discover I 2027-2028  Data Analytics for SA Internship",
+   "city": "Getafe Area",
+   "country": "Espagne",
+   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/XMLNAME--Discover-I-2027-2028--Data-Analytics-for-SA-Internship_JR10457492"
+  },
+  {
+   "id": "901e93fe64f4",
+   "company": "Airbus",
+   "sector": "Aéronautique",
+   "source": "Site entreprise",
+   "first_seen": "2026-11-30T18:39:32Z",
+   "title": "#Discover I 2027-2028 Systems Installation Intern",
+   "city": "Getafe Area",
+   "country": "Espagne",
+   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/XMLNAME--Discover-I-2027-2028-Systems-Installation-Intern_JR10454799"
+  },
+  {
+   "id": "dc305be628aa",
+   "company": "Airbus",
+   "sector": "Aéronautique",
+   "source": "Site entreprise",
+   "first_seen": "2026-11-30T18:39:32Z",
+   "title": "Praktikum (d/m/w) im Bereich Supply Chain & Logistik - Prozessanalyse",
    "city": "Donauwörth",
    "country": "Allemagne",
-   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Donauwrth/VIE---Stress-Engineer--d-f-m-_JR10374041"
+   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Donauwrth/Praktikum--d-m-w--im-Bereich-Supply-Chain---Logistik---Prozessanalyse_JR10434160"
+  },
+  {
+   "id": "ce9cf83c9983",
+   "company": "Airbus",
+   "sector": "Aéronautique",
+   "source": "Site entreprise",
+   "first_seen": "2026-11-30T18:39:32Z",
+   "title": "Werkstudent (d/m/w), (Generative) Softwareentwicklung & MBSE – Fokus Java",
+   "city": "Ulm Area",
+   "country": "Allemagne",
+   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Ulm-Area/Werkstudent--d-m-w--Softwareentwicklung---MBSE--m-w-d----Fokus-Java--UML-SysML---Tool-Migration_JR10445301"
+  },
+  {
+   "id": "3dfcd065f399",
+   "company": "Airbus",
+   "sector": "Aéronautique",
+   "source": "Site entreprise",
+   "first_seen": "2026-11-30T18:39:32Z",
+   "title": "Landing Gear Systems Engineer Placement Student",
+   "city": "Filton",
+   "country": "Royaume-Uni",
+   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Filton/Landing-Gear-Systems-Engineer-Placement-Student_JR10462369"
+  },
+  {
+   "id": "79f1bb6a9972",
+   "company": "Airbus",
+   "sector": "Aéronautique",
+   "source": "Site entreprise",
+   "first_seen": "2026-11-30T18:39:32Z",
+   "title": "System Safety and Reliability Engineer Placement Student",
+   "city": "Filton",
+   "country": "Royaume-Uni",
+   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Filton/System-Safety-and-Reliability-Engineer-Placement-Student_JR10462062"
+  },
+  {
+   "id": "ba7fc428260b",
+   "company": "Thales",
+   "sector": "Défense",
+   "source": "Site entreprise",
+   "first_seen": "2026-11-30T18:39:32Z",
+   "title": "IT Security Intern – Process Automation & Analytics",
+   "city": "Singapore",
+   "country": "Singapour",
+   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Singapore/IT-Security-Intern---Process-Automation---Analytics_R0345662"
+  },
+  {
+   "id": "828d1b638f1b",
+   "company": "Northrop Grumman",
+   "sector": "Défense",
+   "source": "Site entreprise",
+   "first_seen": "2026-11-30T18:39:32Z",
+   "title": "2027 Critical Skills Development Intern - Remote",
+   "city": "United States-Remote",
+   "country": "United States of America",
+   "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Remote/XMLNAME-2027-Critical-Skills-Development-Intern---Remote_R10261601"
+  },
+  {
+   "id": "f1098de75975",
+   "company": "Northrop Grumman",
+   "sector": "Défense",
+   "source": "Site entreprise",
+   "first_seen": "2026-11-30T18:39:32Z",
+   "title": "2027 Computer Systems Intern",
+   "city": "United States-Virginia-Falls Church",
+   "country": "United States of America",
+   "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-Computer-Systems-Intern_R10262120"
   },
   {
    "id": "026d2d3574e9",
@@ -179,17 +355,6 @@
    "city": "Nordenham",
    "country": "Allemagne",
    "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Nordenham/Praktikum-im-Bereich-Composite-Design-Structure-Site-Engineering-NOR_JR10456015"
-  },
-  {
-   "id": "0cd0d428a52b",
-   "company": "Airbus",
-   "sector": "Aéronautique",
-   "source": "Site entreprise",
-   "first_seen": "2026-11-27T16:19:14Z",
-   "title": "ACOLFX intern",
-   "city": "Tianjin Area",
-   "country": "China",
-   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Tianjin-Area/ACOLFX-intern_JR10461118"
   },
   {
    "id": "f8b4788c4328",
@@ -225,50 +390,6 @@
    "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Stuttgart-Area/JR10416290--Praktikum-Abschlussarbeit-im-Bereich-Development-Security-Operations---d-m-w-_JR10416290"
   },
   {
-   "id": "8a444b0d1a40",
-   "company": "Airbus",
-   "sector": "Aéronautique",
-   "source": "Site entreprise",
-   "first_seen": "2026-11-26T16:33:30Z",
-   "title": "Cyber Security Data Intern",
-   "city": "Bangalore Area",
-   "country": "Inde",
-   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Cyber-Security-Data-Intern_JR10454573"
-  },
-  {
-   "id": "31e16be59d7c",
-   "company": "Airbus",
-   "sector": "Aéronautique",
-   "source": "Site entreprise",
-   "first_seen": "2026-11-26T16:33:30Z",
-   "title": "Internship - Flight Physics",
-   "city": "Bangalore Area",
-   "country": "Inde",
-   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Internship---Flight-Physics_JR10449608"
-  },
-  {
-   "id": "6e5f73842ada",
-   "company": "Airbus",
-   "sector": "Aéronautique",
-   "source": "Site entreprise",
-   "first_seen": "2026-11-26T16:33:30Z",
-   "title": "System Design, modelling and Analysis : Internship",
-   "city": "Bangalore Area",
-   "country": "Inde",
-   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/System-Design--modelling-and-Analysis---Internship_JR10447974"
-  },
-  {
-   "id": "67cb74f2db9f",
-   "company": "Airbus",
-   "sector": "Aéronautique",
-   "source": "Site entreprise",
-   "first_seen": "2026-11-26T16:33:30Z",
-   "title": "Internship - Digital Security",
-   "city": "Bangalore Area",
-   "country": "Inde",
-   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Internship---Digital-Security_JR10449628"
-  },
-  {
    "id": "d99ff6fd649c",
    "company": "Airbus",
    "sector": "Aéronautique",
@@ -278,39 +399,6 @@
    "city": "Portsmouth",
    "country": "Royaume-Uni",
    "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Portsmouth/Cross-Program-Industrial-Manager-Placement--12-months-_JR10424162"
-  },
-  {
-   "id": "cb202fd2d9bf",
-   "company": "Airbus",
-   "sector": "Aéronautique",
-   "source": "Site entreprise",
-   "first_seen": "2026-11-26T16:33:30Z",
-   "title": "Summer Internship - Field Service / Customer Support",
-   "city": "Herndon Area, VA",
-   "country": "United States of America",
-   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Herndon-Area-VA/Summer-Internship---Field-Service---Customer-Support_JR10452454"
-  },
-  {
-   "id": "d378db5f973d",
-   "company": "Airbus",
-   "sector": "Aéronautique",
-   "source": "Site entreprise",
-   "first_seen": "2026-11-26T16:33:30Z",
-   "title": "Summer Internship - Finance Services & Transformation",
-   "city": "Herndon Area, VA",
-   "country": "United States of America",
-   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Herndon-Area-VA/Summer-Internship---Finance-Services---Transformation_JR10459120"
-  },
-  {
-   "id": "090d67ff7e5f",
-   "company": "Airbus",
-   "sector": "Aéronautique",
-   "source": "Site entreprise",
-   "first_seen": "2026-11-26T16:33:30Z",
-   "title": "Werkstudent (d/m/w) Projektmanagement (d/m/w)",
-   "city": "Bremen",
-   "country": "Allemagne",
-   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bremen/Werkstudent--d-m-w--Projektmanagement--d-m-w-_JR10459879-1"
   },
   {
    "id": "b76384664321",
@@ -333,39 +421,6 @@
    "city": "GBR - Gosport, UK",
    "country": "Royaume-Uni",
    "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/GBR---Gosport-UK/Supply-Chain-Management-Intern--Vertical-Lift----12-Month-Placement_JR2026522118"
-  },
-  {
-   "id": "6c5b8a4da290",
-   "company": "Northrop Grumman",
-   "sector": "Défense",
-   "source": "Site entreprise",
-   "first_seen": "2026-11-26T16:33:30Z",
-   "title": "2027 Computer Systems Intern",
-   "city": "United States-Virginia-Falls Church",
-   "country": "United States of America",
-   "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-Computer-Systems-Intern_R10262127"
-  },
-  {
-   "id": "2bdb031e0cca",
-   "company": "Northrop Grumman",
-   "sector": "Défense",
-   "source": "Site entreprise",
-   "first_seen": "2026-11-26T16:33:30Z",
-   "title": "2027 Enterprise Productivity Solutions Intern - Falls Church VA",
-   "city": "United States-Virginia-Falls Church",
-   "country": "United States of America",
-   "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-Enterprise-Productivity-Solutions-Intern---Falls-Church-VA_R10262125"
-  },
-  {
-   "id": "d0a757625d07",
-   "company": "Northrop Grumman",
-   "sector": "Défense",
-   "source": "Site entreprise",
-   "first_seen": "2026-11-26T16:33:30Z",
-   "title": "2027 Configuration Management Data Analyst Intern - Falls Church VA",
-   "city": "United States-Virginia-Falls Church",
-   "country": "United States of America",
-   "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Falls-Church/XMLNAME-2027-Configuration-Management-Data-Analyst-Intern---Falls-Church-VA_R10262117"
   },
   {
    "id": "4f6d0558d88d",
@@ -454,17 +509,6 @@
    "city": "United States-Arizona-Gilbert",
    "country": "United States of America",
    "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Arizona-Gilbert/XMLNAME-2027-Electrical-Engineer-Intern---Gilbert-AZ_R10262079"
-  },
-  {
-   "id": "8ae58b2b023a",
-   "company": "Airbus",
-   "sector": "Aéronautique",
-   "source": "Site entreprise",
-   "first_seen": "2026-11-25T16:55:21Z",
-   "title": "#Discover I 2027-2028 Procurement and Site Support Internship",
-   "city": "Getafe Area",
-   "country": "Espagne",
-   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/XMLNAME--Discover-I-2027-2028-Procurement-and-Site-Support-Internship_JR10456339"
   },
   {
    "id": "3f094bdf82ba",
@@ -577,17 +621,6 @@
    "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Filton/Filton-Plant-Performance-Improvement-Placement--125-months-_JR10429933"
   },
   {
-   "id": "3d3f78381f45",
-   "company": "Northrop Grumman",
-   "sector": "Défense",
-   "source": "Site entreprise",
-   "first_seen": "2026-11-23T17:37:15Z",
-   "title": "2027 Software Engineer Intern - Linthicum Maryland",
-   "city": "United States-Maryland-Linthicum",
-   "country": "United States of America",
-   "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Software-Engineer-Intern---Linthicum-Maryland_R10248910"
-  },
-  {
    "id": "0ec55cf26647",
    "company": "Northrop Grumman",
    "sector": "Défense",
@@ -608,28 +641,6 @@
    "city": "Donauwörth",
    "country": "Allemagne",
    "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Donauwrth/Praktikant--m-w-d--im-Bereich-Kompetenzmanagement-und-Entwicklung-des-Ausbildungsangebots_JR10442953"
-  },
-  {
-   "id": "6c00c31bf3bd",
-   "company": "Airbus",
-   "sector": "Aéronautique",
-   "source": "Site entreprise",
-   "first_seen": "2026-11-20T15:01:36Z",
-   "title": "Filton Plant Operations Placement (12.5 monhts)",
-   "city": "Filton",
-   "country": "Royaume-Uni",
-   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Filton/Filton-Plant-Operations-Placement--125-monhts-_JR10429940"
-  },
-  {
-   "id": "87e61304bde5",
-   "company": "Airbus",
-   "sector": "Aéronautique",
-   "source": "Site entreprise",
-   "first_seen": "2026-11-20T15:01:36Z",
-   "title": "Filton Plant Production Support Placement (12.5 months)",
-   "city": "Bristol Area",
-   "country": "Royaume-Uni",
-   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bristol-Area/Filton-Plant-Production-Support-Placement--125-months-_JR10429924"
   },
   {
    "id": "0079429d147b",
@@ -995,28 +1006,6 @@
    "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Mexico-ADS/Analista-de-Comercio-Exterior--Trainee-_JR10454748"
   },
   {
-   "id": "c9260c91c021",
-   "company": "Boeing",
-   "sector": "Aéronautique",
-   "source": "Site entreprise",
-   "first_seen": "2026-11-04T13:56:21Z",
-   "title": "Mandatory Bachelor/Master Thesis - Future Flight Operations Research m/f/d",
-   "city": "DEU - Neu-Isenburg, Germany",
-   "country": "Allemagne",
-   "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/DEU---Neu-Isenburg-Germany/Mandatory-Bachelor-Master-Thesis---Future-Flight-Operations-Research-m-f-d_JR2026527826"
-  },
-  {
-   "id": "ac59d714a09e",
-   "company": "Boeing",
-   "sector": "Aéronautique",
-   "source": "Site entreprise",
-   "first_seen": "2026-11-04T13:56:21Z",
-   "title": "Mandatory Internship - Future Flight Operations Research m/f/d",
-   "city": "DEU - Neu-Isenburg, Germany",
-   "country": "Allemagne",
-   "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/DEU---Neu-Isenburg-Germany/Mandatory-Internship---Future-Flight-Operations-Research-m-f-d_JR2026527825-1"
-  },
-  {
    "id": "1487f04a9fe1",
    "company": "Airbus",
    "sector": "Aéronautique",
@@ -1061,17 +1050,6 @@
    "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Mnchen-Area/Working-student-on-5G-and-LEO-satellite-communication-signals--d-f-m-_JR10445545"
   },
   {
-   "id": "0549b0d6d449",
-   "company": "Airbus",
-   "sector": "Aéronautique",
-   "source": "Site entreprise",
-   "first_seen": "2026-10-31T11:51:16Z",
-   "title": "Praktikant (m/w/d)  Human Resources",
-   "city": "Nordenham",
-   "country": "Allemagne",
-   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Nordenham/Praktikant--m-w-d---Human-Resources_JR10453893"
-  },
-  {
    "id": "32a5d69800b1",
    "company": "Thales",
    "sector": "Défense",
@@ -1081,17 +1059,6 @@
    "city": "Praha",
    "country": "Czechia",
    "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Praha/STAGE---Agentic-AI-to-support-Web-UI-and-API-testing---H-F_R0344862"
-  },
-  {
-   "id": "417eda0db0a2",
-   "company": "Northrop Grumman",
-   "sector": "Défense",
-   "source": "Site entreprise",
-   "first_seen": "2026-10-29T12:29:10Z",
-   "title": "2027 Intern Facilities Management - San Diego CA",
-   "city": "United States-California-San Diego",
-   "country": "United States of America",
-   "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-San-Diego/XMLNAME-2027-Intern-Facilities-Management---San-Diego-CA_R10258075"
   },
   {
    "id": "a58e461f8cb4",
@@ -1169,17 +1136,6 @@
    "city": "Stuttgart Area",
    "country": "Allemagne",
    "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Stuttgart-Area/Praktikum--Entwicklung-von-Kommunikationsmodulen-im-Bereich-Aktive-Antennen---d-m-w-_JR10441617-1"
-  },
-  {
-   "id": "64b7cc1d8fcf",
-   "company": "Airbus",
-   "sector": "Aéronautique",
-   "source": "Site entreprise",
-   "first_seen": "2026-10-20T11:05:22Z",
-   "title": "On-the-job Trainee (Finance)",
-   "city": "Pasay City",
-   "country": "Philippines",
-   "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Pasay-City/On-the-job-Trainee--Finance-_JR10436689"
   },
   {
    "id": "daf620aee687",
@@ -1292,17 +1248,6 @@
    "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Barcelona/Qual-Meth-tech-INTERN_R0337343-1"
   },
   {
-   "id": "1ff7b151a91d",
-   "company": "Thales",
-   "sector": "Défense",
-   "source": "Site entreprise",
-   "first_seen": "2026-10-08T11:44:00Z",
-   "title": "Embedded Mobile Software Engineer Intern",
-   "city": "Singapore",
-   "country": "Singapour",
-   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Singapore/Software-Engineer-Intern---Middleware--IBS-_R0334782"
-  },
-  {
    "id": "15b6dd08cc6f",
    "company": "Thales",
    "sector": "Défense",
@@ -1312,6 +1257,17 @@
    "city": "Singapore",
    "country": "Singapour",
    "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Singapore/Communications-Intern_R0338806"
+  },
+  {
+   "id": "1ff7b151a91d",
+   "company": "Thales",
+   "sector": "Défense",
+   "source": "Site entreprise",
+   "first_seen": "2026-10-08T11:44:00Z",
+   "title": "Embedded Mobile Software Engineer Intern",
+   "city": "Singapore",
+   "country": "Singapour",
+   "url": "https://thales.wd3.myworkdayjobs.com/Careers/job/Singapore/Software-Engineer-Intern---Middleware--IBS-_R0334782"
   },
   {
    "id": "c649c3fa10f7",
