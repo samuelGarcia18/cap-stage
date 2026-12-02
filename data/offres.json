@@ -1,6 +1,11 @@
 {
- "updated": "2026-11-30T18:39:32Z",
- "errors": {},
+ "updated": "2026-12-02T01:33:08Z",
+ "errors": {
+  "Airbus": "HTTPError: HTTP Error 429: Too Many Requests",
+  "Thales": "HTTPError: HTTP Error 429: Too Many Requests",
+  "Boeing": "HTTPError: HTTP Error 429: Too Many Requests (connecteur non vérifié : contrôlez host/tenant/site)",
+  "Northrop Grumman": "HTTPError: HTTP Error 429: Too Many Requests (connecteur non vérifié : contrôlez host/tenant/site)"
+ },
  "manual": [
   {
    "name": "Lockheed Martin",
@@ -66,7 +71,7 @@
    "name": "RTX (Raytheon, Collins, Pratt & Whitney)",
    "sector": "Défense",
    "url": "https://careers.rtx.com",
-   "why": "système de recrutement non détecté (page chargée par JavaScript ou outil maison)"
+   "why": "page inaccessible (HTTPError)"
   },
   {
    "name": "Rolls-Royce",
