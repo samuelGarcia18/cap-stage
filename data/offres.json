@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T18:43:38Z",
+ "updated": "2026-12-08T17:49:42Z",
  "errors": {
   "Airbus": "HTTPError: HTTP Error 429: Too Many Requests",
   "Thales": "HTTPError: HTTP Error 429: Too Many Requests",
@@ -29,7 +29,7 @@
    "name": "KNDS",
    "sector": "Défense",
    "url": "https://www.knds.de/en/career/career-at-knds/internships-bachelors-studies",
-   "why": "système de recrutement non détecté (page chargée par JavaScript ou outil maison)"
+   "why": "page inaccessible (RemoteDisconnected)"
   },
   {
    "name": "MBDA",
