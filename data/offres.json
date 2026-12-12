@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:59:34Z",
+ "updated": "2026-12-12T21:44:37Z",
  "errors": {
   "Airbus": "HTTPError: HTTP Error 429: Too Many Requests",
   "Thales": "HTTPError: HTTP Error 429: Too Many Requests",
@@ -71,7 +71,7 @@
    "name": "RTX (Raytheon, Collins, Pratt & Whitney)",
    "sector": "Défense",
    "url": "https://careers.rtx.com",
-   "why": "système de recrutement non détecté (page chargée par JavaScript ou outil maison)"
+   "why": "page inaccessible (HTTPError)"
   },
   {
    "name": "Rolls-Royce",
