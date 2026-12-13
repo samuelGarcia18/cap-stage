@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T21:44:37Z",
+ "updated": "2026-12-13T21:02:00Z",
  "errors": {
   "Airbus": "HTTPError: HTTP Error 429: Too Many Requests",
   "Thales": "HTTPError: HTTP Error 429: Too Many Requests",
